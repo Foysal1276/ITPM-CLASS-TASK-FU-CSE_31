@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Finish Todo API assignment",
+    "description": "Implement all endpoints and test with Postman",
+    "completed": false,
+    "priority": "high"
+  },
+  {
+    "id": 2,
+    "title": "Buy groceries",
+    "description": "Milk, eggs, bread, and vegetables",
+    "completed": false,
+    "priority": "medium"
+  },
+  {
+    "id": 3,
+    "title": "Read a book",
+    "description": "Continue reading 'Clean Code'",
+    "completed": true,
+    "priority": "low"
+  },
+  {
+    "id": 4,
+    "title": "Workout",
+    "description": "30 minutes of cardio and strength training",
+    "completed": false,
+    "priority": "medium"
+  },
+  {
+    "id": 5,
+    "title": "Call parents",
+    "description": "Catch up with family over the weekend",
+    "completed": true,
+    "priority": "low"
+  }
+]
